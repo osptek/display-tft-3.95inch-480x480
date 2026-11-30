@@ -77,6 +77,14 @@
       <sub>ST7701S · RGB · 触摸 FT6336U · <a href="./versions/YDP395BT009-V1/">完整资料 →</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>YDP395BT010-V1</b>
+      <br>
+      <sub>ST7701S · RGB · 触摸 FT6336U · <a href="./versions/YDP395BT010-V1/">完整资料 →</a></sub>
+    </td>
+    <td></td>
+  </tr>
 </table>
 
 <sub>
@@ -87,6 +95,7 @@
 | YDP395BT004-V4 | ST7701S | FT6336U | RGB | [完整资料](./versions/YDP395BT004-V4/) |
 | YDP395BT008-V1 | ST7102 | ST7102 | MIPI | [完整资料](./versions/YDP395BT008-V1/) |
 | YDP395BT009-V1 | ST7701S | FT6336U | RGB | [完整资料](./versions/YDP395BT009-V1/) |
+| YDP395BT010-V1 | ST7701S | FT6336U | RGB | [完整资料](./versions/YDP395BT010-V1/) |
 
 </sub>
 
