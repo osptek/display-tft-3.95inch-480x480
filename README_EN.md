@@ -69,7 +69,13 @@ Repo id: `display-tft-3.95inch-480x480`
       <br>
       <sub>ST7102 · MIPI · Touch ST7102 · <a href="./versions/YDP395BT008-V1/">Full docs →</a></sub>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <a href="./versions/YDP395BT009-V1/"><img alt="YDP395BT009-V1" src="./versions/YDP395BT009-V1/images/png-1.png" width="400" /></a>
+      <br>
+      <b>YDP395BT009-V1</b>
+      <br>
+      <sub>ST7701S · RGB · Touch FT6336U · <a href="./versions/YDP395BT009-V1/">Full docs →</a></sub>
+    </td>
   </tr>
 </table>
 
@@ -80,6 +86,7 @@ Repo id: `display-tft-3.95inch-480x480`
 | YDP395B005-V4 | ST7102 | ST7102 | RGB | [Full docs](./versions/YDP395B005-V4/) |
 | YDP395BT004-V4 | ST7701S | FT6336U | RGB | [Full docs](./versions/YDP395BT004-V4/) |
 | YDP395BT008-V1 | ST7102 | ST7102 | MIPI | [Full docs](./versions/YDP395BT008-V1/) |
+| YDP395BT009-V1 | ST7701S | FT6336U | RGB | [Full docs](./versions/YDP395BT009-V1/) |
 
 </sub>
 
