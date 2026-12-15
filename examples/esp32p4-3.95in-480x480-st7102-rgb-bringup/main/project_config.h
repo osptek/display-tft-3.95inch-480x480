@@ -1,0 +1,36 @@
+#pragma once
+
+/* ESP32-P4 片内 LDO 输出（VDDO_FLASH/PSRAM/3/4，与 sdkconfig 闪存/PSRAM 域一致） */
+#define PROJECT_LDO_VO1_VOLTAGE_MV           3300 /* VDDO_FLASH */
+#define PROJECT_LDO_VO2_VOLTAGE_MV           1800 /* VDDO_PSRAM，须与 sdkconfig CONFIG_ESP_LDO_VOLTAGE_PSRAM_DOMAIN 一致 */
+#define PROJECT_LDO_VO3_VOLTAGE_MV           3300 /* VDDO_3 */
+#define PROJECT_LDO_VO4_VOLTAGE_MV           3300 /* VDDO_4 → VDD_IO_5 */
+
+/* 3.95" BOE ST7102，RGB565 接到 RGB666 各通道高位 */
+/* 直读 PSRAM 时滑动偶发横向回绕；每块 40 行，双块共 75 KiB，0 可切回直读。 */
+#define PROJECT_LCD_RGB_BOUNCE_BUFFER_HEIGHT 40
+#define PROJECT_LCD_BK_LIGHT_ON_LEVEL        1
+#define PROJECT_LCD_PANEL_BPP                18 /* RGB666 COLMOD */
+/* P4 输出数据的边沿：0=上升沿，1=下降沿 */
+#define PROJECT_LCD_PCLK_ACTIVE_NEG          1
+
+/* LVGL 任务 */
+#define PROJECT_LVGL_PORT_TICK               2
+#define PROJECT_LVGL_PORT_TASK_MAX_DELAY_MS  500
+#define PROJECT_LVGL_PORT_TASK_MIN_DELAY_MS  1
+#define PROJECT_LVGL_PORT_TASK_PRIORITY      5
+#define PROJECT_LVGL_PORT_TASK_STACK_SIZE_KB 16
+#define PROJECT_LVGL_PORT_TOUCH_POLL_MS      20
+#define PROJECT_LVGL_PORT_TOUCH_TASK_STACK_KB 4
+#define PROJECT_LVGL_PORT_TASK_CORE          0    /* 与 RGB 补数中断同核，补数时暂停 LVGL 对 PSRAM 的访问 */
+#define PROJECT_LVGL_PORT_VSYNC_WAIT_MS      200  /* 等待帧缓冲可复用的超时 */
+#define PROJECT_LVGL_PORT_VSYNC_HEALTH_MS    3000 /* 分别统计 VSYNC、帧完成和 LVGL 提交 */
+
+/* ST7102 BOE 屏厂 RGB 初始化与时序：docs/ST7102_BOE_480480_60hz_0109_tp 3ms_GX RGB 20250414.txt */
+#define PROJECT_LCD_PCLK_HZ                  20500000
+#define PROJECT_LCD_HSW 2
+#define PROJECT_LCD_HBP 40
+#define PROJECT_LCD_HFP 40
+#define PROJECT_LCD_VSW 2
+#define PROJECT_LCD_VBP 14
+#define PROJECT_LCD_VFP 112
