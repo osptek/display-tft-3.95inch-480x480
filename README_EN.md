@@ -54,6 +54,8 @@ Repo id: `display-tft-3.95inch-480x480`
       <sub>ST7102 · RGB · Touch ST7102 · <a href="./versions/YDP395B005-V4/">Full docs →</a></sub>
     </td>
     <td align="center" width="50%">
+      <a href="./versions/YDP395BET011-V1/"><img alt="YDP395BET011-V1" src="./versions/YDP395BET011-V1/images/PNG-1.png" width="400" /></a>
+      <br>
       <b>YDP395BET011-V1</b>
       <br>
       <sub>ST7102 · RGB · Touch ST7102 · <a href="./versions/YDP395BET011-V1/">Full docs →</a></sub>

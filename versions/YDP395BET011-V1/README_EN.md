@@ -12,6 +12,8 @@
   <img alt="Touch: ST7102" src="https://img.shields.io/badge/Touch-ST7102-F39C12?style=flat-square" />
 </p>
 
+<p align="center"><img alt="OSPTEK 3.95&quot; 480×480 TFT module product image" src="./images/PNG-1.png" width="640" /></p>
+
 ## Contents
 
 - [Specifications](#specifications)

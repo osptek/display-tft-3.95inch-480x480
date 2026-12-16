@@ -54,6 +54,8 @@
       <sub>ST7102 · RGB · 触摸 ST7102 · <a href="./versions/YDP395B005-V4/">完整资料 →</a></sub>
     </td>
     <td align="center" width="50%">
+      <a href="./versions/YDP395BET011-V1/"><img alt="YDP395BET011-V1" src="./versions/YDP395BET011-V1/images/PNG-1.png" width="400" /></a>
+      <br>
       <b>YDP395BET011-V1</b>
       <br>
       <sub>ST7102 · RGB · 触摸 ST7102 · <a href="./versions/YDP395BET011-V1/">完整资料 →</a></sub>
