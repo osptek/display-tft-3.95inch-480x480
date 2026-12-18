@@ -31,7 +31,7 @@
 | Size | 3.95 inch |
 | Type | TFT |
 | Resolution | 480×480 |
-| Outline | 83.85 x 83.85 x 3.27 mm |
+| Outline | 83.85 x 83.85 x 3.32 mm |
 | Active area | 71.86 x 70.18 mm |
 | Interface | RGB |
 | Driver IC | ST7701S |
